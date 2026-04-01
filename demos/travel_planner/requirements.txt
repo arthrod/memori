@@ -3,7 +3,7 @@
 
 # Memori SDK
 memorisdk==1.0.2
-streamlit==1.47.1
+streamlit==1.54.0
 python-dotenv==1.0.1
 # CrewAI and AI dependencies  
 crewai==0.152.0
